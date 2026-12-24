@@ -95,8 +95,4 @@ Pour lancer les tests :
 & "C:\Program Files\Epic Games\UE_5.8\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "C:\Chemin\MonProjet.uproject" '-ExecCmds="Automation RunTests Nostalgic;Quit"' -unattended -nullrhi
 ```
 
-Le test des optimisations modifie temporairement le `DefaultEngine.ini` du projet, puis remet son contenu. Mieux vaut le lancer dans un projet de test.
 
----
-
-Projet indépendant, non affilié à Epic Games. Unreal Engine est une marque d'Epic Games, Inc.
